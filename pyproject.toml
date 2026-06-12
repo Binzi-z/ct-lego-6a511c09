@@ -115,7 +115,7 @@ optional = true
 
 [tool.poetry.group.prod.dependencies]
 uwsgi = "2.0.22"
-flower = "1.2.0"
+flower = "2.0.1"
 
 
 [build-system]
