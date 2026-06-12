@@ -1,0 +1,15 @@
+{% extends "email/base.txt" %}
+
+{% block content %}
+
+Hei!
+
+Noen har startet registrering av en ny bruker på Abakus.no.
+For å fullføre registreringen, trykk på lenken under:
+
+{{ frontend_url }}/users/registration/?token={{ token }}
+
+Startet ikke du registreringen? Ignorer denne mailen. Du kan eventuelt ta kontakt
+med Webkom om du har spørsmål ({{ contact_email }}).
+
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "email/base.txt" %}
+
+{% block content %}
+
+Hei, {{ first_name }}!
+
+Du har fått en prikk med vekt {{ weight }} fra {{ event }} på grunn av:
+
+{{ reason }}
+
+
+Du kan se alle prikkene dine på {{ frontend_url }}/users/me/
+
+{% endblock %}

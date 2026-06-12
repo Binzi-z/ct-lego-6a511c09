@@ -1,0 +1,372 @@
+- model: events.Event
+  pk: 1
+  fields:
+    title: POOLS_WITH_REGISTRATIONS
+    description: TestIngress1
+    text: TestText1
+    event_type: company_presentation
+    event_status_type: NORMAL
+    location: R1
+    company: 1
+    start_time: "2118-09-01T13:20:30+03:00"
+    end_time: "2118-09-01T15:20:30+03:00"
+    created_by: 2
+    require_auth: False
+
+- model: events.Event
+  pk: 2
+  fields:
+    title: NO_POOLS_ABAKUS
+    description: TestIngress2
+    text: TestText2
+    event_type: company_presentation
+    event_status_type: NORMAL
+    location: F254
+    company: 2
+    start_time: "2118-09-02T13:20:30+03:00"
+    end_time: "2118-09-02T15:20:30+03:00"
+    pinned: true
+    created_by: 1
+    require_auth: False
+
+- model: events.Event
+  pk: 3
+  fields:
+    title: NO_POOLS_WEBKOM
+    description: TestIngress3
+    text: TestText3
+    event_type: company_presentation
+    event_status_type: NORMAL
+    location: F254
+    company: 3
+    start_time: "2118-09-03T13:20:30+03:00"
+    end_time: "2118-09-03T15:20:30+03:00"
+    created_by: 1
+    require_auth: True
+    can_view_groups:
+      - - Webkom
+
+- model: events.Event
+  pk: 4
+  fields:
+    title: POOLS_NO_REGISTRATIONS
+    description: TestIngress4
+    text: TestText4
+    event_type: company_presentation
+    event_status_type: NORMAL
+    location: R1
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    created_by: 1
+    require_auth: False
+    use_consent: true
+
+- model: events.Event
+  pk: 5
+  fields:
+    title: POOLS_AND_PRICED
+    description: TestIngress5
+    text: TestText5
+    event_type: party
+    event_status_type: NORMAL
+    location: R1
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    is_priced: True
+    use_stripe: True
+    price_member: 10000
+    price_guest: 15000
+    payment_due_date: "2011-09-01T13:20:30+03:00"
+    created_by: 1
+    require_auth: False
+
+- model: events.Event
+  pk: 6
+  fields:
+    title: GROUP_ONLY
+    description: TestIngress6
+    text: TestText6
+    event_type: party
+    event_status_type: NORMAL
+    location: R1
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    created_by: 3
+    require_auth: True
+    can_view_groups:
+      - - Abakom
+
+- model: events.Event
+  pk: 7
+  fields:
+    title: TBA_EVENT
+    description: TestIngress7
+    text: TestText7
+    event_type: party
+    event_status_type: "TBA"
+    location: blabla
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    require_auth: False
+    created_by: 3
+
+- model: events.Event
+  pk: 8
+  fields:
+    title: OPEN_EVENT
+    description: TestIngress8
+    text: TestText8
+    event_type: party
+    event_status_type: "OPEN"
+    location: R1
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    require_auth: False
+    created_by: 3
+
+- model: events.Event
+  pk: 9
+  fields:
+    title: INFINITE_EVENT
+    description: TestIngress9
+    text: TestText9
+    event_type: party
+    event_status_type: "INFINITE"
+    location: R1
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    require_auth: False
+    created_by: 3
+
+- model: events.Event
+  pk: 10
+  fields:
+    title: EXPORT_INFO_EVENT
+    description: RonaTime
+    text: RonaParty
+    event_type: party
+    event_status_type: NORMAL
+    location: "Scandic Lerkendal"
+    start_time: "2118-09-01T13:20:30+03:00"
+    end_time: "2118-09-01T15:20:30+03:00"
+    created_by: 1
+    require_auth: False
+
+- model: events.Event
+  pk: 11
+  fields:
+    title: WEBKOM_ONLY
+    description: TestIngress11
+    text: TestText11
+    event_type: party
+    event_status_type: NORMAL
+    location: R1
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    created_by: 3
+    require_auth: True
+    can_view_groups:
+      - - Webkom
+
+- model: events.Event
+  pk: 12
+  fields:
+    title: BEDKOM_ONLY
+    description: TestIngress11
+    text: TestText11
+    event_type: party
+    event_status_type: NORMAL
+    location: R1
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T13:20:30+03:00"
+    created_by: 3
+    require_auth: True
+    can_view_groups:
+      - - Bedkom
+
+- model: events.Event
+  pk: 13
+  fields:
+    title: ALLERGIES_EVENT
+    description: TestIngress13
+    text: TestIngress13
+    event_type: party
+    event_status_type: NORMAL
+    location: "F252"
+    start_time: "2011-09-01T13:20:30+03:00"
+    end_time: "2012-09-01T15:20:30+03:00"
+    created_by: 1
+    require_auth: False
+    responsible_group: 25
+
+- model: events.Pool
+  pk: 1
+  fields:
+    name: Abakusmember
+    capacity: 2
+    event: 1
+    counter: 2
+    activation_date: "2011-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Abakus
+
+- model: events.Pool
+  pk: 2
+  fields:
+    name: Webkom
+    capacity: 3
+    event: 1
+    activation_date: "2011-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Webkom
+
+- model: events.Pool
+  pk: 3
+  fields:
+    name: Abakusmember
+    capacity: 3
+    event: 4
+    activation_date: "2011-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Abakus
+
+- model: events.Pool
+  pk: 4
+  fields:
+    name: Webkom
+    capacity: 2
+    event: 4
+    activation_date: "2011-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Webkom
+
+- model: events.Pool
+  pk: 5
+  fields:
+    name: Users
+    capacity: 10
+    event: 5
+    activation_date: "2016-01-01T13:20:30+03:00"
+    permission_groups:
+      - - Users
+
+- model: events.Pool
+  pk: 6
+  fields:
+    name: Abakusmember
+    capacity: 3
+    event: 5
+    counter: 3
+    activation_date: "2011-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Abakus
+
+- model: events.Pool
+  pk: 7
+  fields:
+    name: Abakusmember
+    capacity: 0
+    event: 9
+    counter: 0
+    activation_date: "2011-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Abakus
+
+- model: events.Pool
+  pk: 8
+  fields:
+    name: Abakusmember
+    capacity: 2
+    event: 10
+    counter: 1
+    activation_date: "2019-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Abakus
+
+- model: events.Pool
+  pk: 9
+  fields:
+    name: Abakusmember
+    capacity: 1
+    event: 13
+    counter: 1
+    activation_date: "2019-09-01T13:20:30+03:00"
+    permission_groups:
+      - - Abakus
+
+- model: events.Registration
+  pk: 1
+  fields:
+    user: 1
+    event: 1
+    pool: 1
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"
+    feedback: "LIKER IKKE PIZZA"
+    presence: "PRESENT"
+
+- model: events.Registration
+  pk: 2
+  fields:
+    user: 2
+    event: 1
+    pool: 1
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"
+    feedback: "LIKER IKKE PIZZA"
+
+- model: events.Registration
+  pk: 3
+  fields:
+    user: 1
+    event: 5
+    pool: 5
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"
+    payment_status: "succeeded"
+
+- model: events.Registration
+  pk: 4
+  fields:
+    user: 2
+    event: 5
+    pool: 5
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"
+    payment_status: "succeeded"
+
+- model: events.Registration
+  pk: 5
+  fields:
+    user: 3
+    event: 5
+    pool: 5
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"
+
+- model: events.Registration
+  pk: 6
+  fields:
+    user: 3
+    event: 10
+    pool: 8
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"
+
+- model: events.Registration
+  pk: 7
+  fields:
+    user: 11
+    event: 13
+    pool: 9
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"
+
+- model: events.Registration
+  pk: 8
+  fields:
+    user: 10
+    event: 1
+    pool: null
+    registration_date: "2011-09-01T13:20:30+03:00"
+    status: "SUCCESS_REGISTER"

@@ -1,0 +1,69 @@
+- model: companies.Semester
+  pk: 1
+  fields:
+    semester: 'spring'
+    year: 2017
+
+- model: companies.Semester
+  pk: 2
+  fields:
+    semester: 'autumn'
+    year: 2017
+
+- model: companies.Company
+  pk: 1
+  fields:
+    name: 'Facebook'
+    phone: '123 45 678'
+
+- model: companies.Company
+  pk: 2
+  fields:
+    name: 'Itera'
+    description: 'Itera er et kommunikasjons- og teknologiselskap. Vi leverer tjenester innen rådgivning og strategi, design og utvikling, drift og forvaltning. Vi er engasjerte fagspesialister som jobber i tverrfaglige team fordi vi vet at vi med ulike faglige ståsteder avdekker helt nye muligheter og løsninger som gir verdi til kundene våre.'
+    phone: ''
+
+- model: companies.Company
+  pk: 3
+  fields:
+    name: 'Webkom'
+    description: 'Webkom er webkom'
+    phone: ''
+
+- model: companies.SemesterStatus
+  pk: 1
+  fields:
+    semester: 1
+    company: 1
+    contacted_status: ['interested']
+
+- model: companies.StudentCompanyContact
+  pk: 1
+  fields:
+    company: 1
+    user: 1
+    semester: 1
+
+- model: companies.StudentCompanyContact
+  pk: 2
+  fields:
+    company: 1
+    user: 2
+    semester: 2
+
+- model: companies.StudentCompanyContact
+  pk: 3
+  fields:
+    company: 3
+    user: 1
+    semester: 2
+
+
+- model: companies.CompanyContact
+  pk: 1
+  fields:
+    name: 'Sylliaas Eiriksen'
+    role: 'sjef'
+    mail: 'rekt@chill.no'
+    phone: '12121212'
+    company: 1

@@ -1,0 +1,54 @@
+- model: tags.Tag
+  fields:
+    tag: weekly
+
+- model: articles.Article
+  pk: 1
+  fields:
+    title: faget get rekt
+    created_by: 1
+    authors: [1]
+    description: much good
+    text: >
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+      sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    can_view_groups:
+      - - UserAdminTest
+      - - CommentTest
+
+- model: articles.Article
+  pk: 2
+  fields:
+    title: Ikkje løye det!
+    created_by: 1
+    authors: [1]
+    description: Om du e Tore?
+    text: Tore Tang, en gammal mann. Hele webkom kjenner han.
+    can_view_groups:
+      - - CommentTest
+
+- model: articles.Article
+  pk: 3
+  fields:
+    title: Alle kan se!
+    created_by: 1
+    authors: [1]
+    description: Håper jeg ..
+    text: huehehehuuehhuehuehuehuehue
+    require_auth: False
+
+- model: articles.Article
+  pk: 4
+  fields:
+    title: Ukens Weekly
+    created_by: 1
+    authors: [1]
+    description: Skjedd sykt mye bra denne uken
+    text: >
+      HS har snakket om at de skal få flere daljer, backup har
+      snakket om hvorfor de skal ha bånd. Revyen har blitt glemt og
+      alle de inkluderte har diskutert inkludering. IDI har ikke svart
+      på mail og kontoret er rotete.
+    require_auth: False
+    tags:
+      - weekly

@@ -1,0 +1,13 @@
+{% extends "email/base.txt" %}
+
+{% block content %}
+
+Hei, {{ first_name }}!
+
+{{ author_name }} har svart på din kommentar på {{ target }}:
+
+{{ text }}
+
+Les mer på {{ url }}.
+
+{% endblock %}

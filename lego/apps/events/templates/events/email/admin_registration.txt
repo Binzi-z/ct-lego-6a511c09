@@ -1,0 +1,11 @@
+{% extends "email/base.txt" %}
+
+{% block content %}
+
+Hei, {{ first_name }}!
+
+En administrator har meldt deg på arrangementet {{ event }} på grunn av:
+
+{{ reason }}
+
+{% endblock %}

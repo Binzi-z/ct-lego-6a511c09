@@ -1,0 +1,380 @@
+# =======================
+# Webkom user
+# =======================
+- model: users.Membership
+  pk: 1
+  fields:
+    user:
+      - webkom
+    abakus_group:
+      - Users
+- model: users.Membership
+  pk: 2
+  fields:
+    user:
+      - webkom
+    abakus_group:
+      - Abakus
+- model: users.Membership
+  pk: 3
+  fields:
+    user:
+      - webkom
+    abakus_group:
+      - Webkom
+    role: "leader"
+- model: users.Membership
+  pk: 4
+  fields:
+    user:
+      - webkom
+    abakus_group:
+      - 3. klasse Datateknologi
+
+# =======================
+# Webkom rec user
+# =======================
+- model: users.Membership
+  pk: 5
+  fields:
+    user:
+      - webkomrec
+    abakus_group:
+      - Users
+- model: users.Membership
+  pk: 6
+  fields:
+    user:
+      - webkomrec
+    abakus_group:
+      - Abakus
+- model: users.Membership
+  pk: 7
+  fields:
+    user:
+      - webkomrec
+    abakus_group:
+      - Webkom
+    role: "recruiting"
+- model: users.Membership
+  pk: 8
+  fields:
+    user:
+      - webkomrec
+    abakus_group:
+      - 3. klasse Datateknologi
+
+# =======================
+# Bedkom user
+# =======================
+- model: users.Membership
+  pk: 9
+  fields:
+    user:
+      - bedkom
+    abakus_group:
+      - Users
+- model: users.Membership
+  pk: 10
+  fields:
+    user:
+      - bedkom
+    abakus_group:
+      - Abakus
+- model: users.Membership
+  pk: 11
+  fields:
+    user:
+      - bedkom
+    abakus_group:
+      - Bedkom
+    role: "leader"
+- model: users.Membership
+  pk: 12
+  fields:
+    user:
+      - bedkom
+    abakus_group:
+      - 3. klasse Kommunikasjonsteknologi
+
+# =======================
+# Bedkom rec user
+# =======================
+- model: users.Membership
+  pk: 13
+  fields:
+    user:
+      - bedkomrec
+    abakus_group:
+      - Users
+- model: users.Membership
+  pk: 14
+  fields:
+    user:
+      - bedkomrec
+    abakus_group:
+      - Abakus
+- model: users.Membership
+  pk: 15
+  fields:
+    user:
+      - bedkomrec
+    abakus_group:
+      - Bedkom
+    role: "recruiting"
+- model: users.Membership
+  pk: 16
+  fields:
+    user:
+      - bedkomrec
+    abakus_group:
+      - 3. klasse Kommunikasjonsteknologi
+
+# =======================
+# Abakus Leader
+# =======================
+- model: users.Membership
+  pk: 17
+  fields:
+    user:
+      - leader
+    abakus_group:
+      - Users
+- model: users.Membership
+  pk: 18
+  fields:
+    user:
+      - leader
+    abakus_group:
+      - Abakus
+- model: users.Membership
+  pk: 19
+  fields:
+    user:
+      - leader
+    abakus_group:
+      - Hovedstyret
+    role: "leader"
+- model: users.Membership
+  pk: 20
+  fields:
+    user:
+      - leader
+    abakus_group:
+      - 5. klasse Datateknologi
+- model: users.Membership
+  pk: 21
+  fields:
+    user:
+      - boblee
+    abakus_group:
+      - Abakus
+
+# =======================
+# Abalan (2 members)
+# =======================
+- model: users.Membership
+  pk: 22
+  fields:
+    user:
+      - jaclynburke
+    abakus_group:
+      - Abalan
+    role: "leader"
+- model: users.Membership
+  pk: 23
+  fields:
+    user:
+      - jenniferbauer
+    abakus_group:
+      - Abalan
+
+# =======================
+# Abacava (5 members)
+# =======================
+- model: users.Membership
+  pk: 24
+  fields:
+    user:
+      - catherineholmes
+    abakus_group:
+      - Abacava
+    role: "leader"
+- model: users.Membership
+  pk: 25
+  fields:
+    user:
+      - mariavega
+    abakus_group:
+      - Abacava
+- model: users.Membership
+  pk: 26
+  fields:
+    user:
+      - emmabyrd
+    abakus_group:
+      - Abacava
+- model: users.Membership
+  pk: 27
+  fields:
+    user:
+      - morganfrazier
+    abakus_group:
+      - Abacava
+- model: users.Membership
+  pk: 28
+  fields:
+    user:
+      - kyliestevenson
+    abakus_group:
+      - Abacava
+
+# =======================
+# Abacraft (8 members)
+# =======================
+- model: users.Membership
+  pk: 29
+  fields:
+    user:
+      - bernardrojas
+    abakus_group:
+      - Abacraft
+    role: "leader"
+- model: users.Membership
+  pk: 30
+  fields:
+    user:
+      - irenelittle
+    abakus_group:
+      - Abacraft
+- model: users.Membership
+  pk: 31
+  fields:
+    user:
+      - taylerperkins
+    abakus_group:
+      - Abacraft
+- model: users.Membership
+  pk: 32
+  fields:
+    user:
+      - brittneyjennings
+    abakus_group:
+      - Abacraft
+- model: users.Membership
+  pk: 33
+  fields:
+    user:
+      - karinahayes
+    abakus_group:
+      - Abacraft
+- model: users.Membership
+  pk: 34
+  fields:
+    user:
+      - brittaniparker
+    abakus_group:
+      - Abacraft
+- model: users.Membership
+  pk: 35
+  fields:
+    user:
+      - claudiaross
+    abakus_group:
+      - Abacraft
+- model: users.Membership
+  pk: 36
+  fields:
+    user:
+      - brandenrobles
+    abakus_group:
+      - Abacraft
+
+# =======================
+# Abarun (12 members)
+# =======================
+- model: users.Membership
+  pk: 37
+  fields:
+    user:
+      - terrymarsh
+    abakus_group:
+      - Abarun
+    role: "leader"
+- model: users.Membership
+  pk: 38
+  fields:
+    user:
+      - ronaldcarlson
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 39
+  fields:
+    user:
+      - veronicapearson
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 40
+  fields:
+    user:
+      - rickystevenson
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 41
+  fields:
+    user:
+      - emileegoodman
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 42
+  fields:
+    user:
+      - davisbowers
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 43
+  fields:
+    user:
+      - taryndennis
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 44
+  fields:
+    user:
+      - delaneywong
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 45
+  fields:
+    user:
+      - lukecollins
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 46
+  fields:
+    user:
+      - rachaellong
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 47
+  fields:
+    user:
+      - jarredmoss
+    abakus_group:
+      - Abarun
+- model: users.Membership
+  pk: 48
+  fields:
+    user:
+      - haydenfoster
+    abakus_group:
+      - Abarun

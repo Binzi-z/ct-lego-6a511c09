@@ -1,0 +1,54 @@
+- model: polls.Poll
+  pk: 1
+  fields:
+    title: Hvor skaffer du kok?
+    description: Officia deserunt mollit anim id est laborum.
+    pinned: true
+
+- model: polls.Poll
+  pk: 2
+  fields:
+    title: en annen poll
+    description: Officia deserunt mollit anim id est laborum.
+
+- model: polls.Option
+  pk: 1
+  fields:
+    name: Tinder
+    votes: 5
+    poll: 1
+
+- model: polls.Option
+  pk: 2
+  fields:
+    name: Grindr
+    votes: 10
+    poll: 1
+
+- model: polls.Option
+  pk: 3
+  fields:
+    name: Github
+    votes: 13
+    poll: 1
+
+- model: polls.Option
+  pk: 5
+  fields:
+    name: Bodegaen
+    votes: 31
+    poll: 1
+
+- model: polls.Option
+  pk: 6
+  fields:
+    name: yo
+    votes: 9
+    poll: 2
+
+- model: polls.Option
+  pk: 7
+  fields:
+    name: yo
+    votes: 4
+    poll: 2

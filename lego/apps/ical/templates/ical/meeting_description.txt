@@ -1,0 +1,7 @@
+Du er invitert i møte: {{title}}
+
+{{description}}
+
+Referent: {{reportAuthor}}
+
+{{url}}

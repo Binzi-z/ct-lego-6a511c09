@@ -1,0 +1,175 @@
+- model: tags.Tag
+  fields:
+    tag: javascript
+
+- model: tags.Tag
+  fields:
+    tag: java
+
+- model: tags.Tag
+  fields:
+    tag: abakus
+
+- model: tags.Tag
+  fields:
+    tag: arrkom
+
+- model: tags.Tag
+  fields:
+    tag: bankkom
+
+- model: tags.Tag
+  fields:
+    tag: bedkom
+
+- model: tags.Tag
+  fields:
+    tag: readme
+
+- model: tags.Tag
+  fields:
+    tag: fagkom
+
+- model: tags.Tag
+  fields:
+    tag: labamba
+
+- model: tags.Tag
+  fields:
+    tag: pr
+
+- model: tags.Tag
+  fields:
+    tag: webkom
+
+- model: tags.Tag
+  fields:
+    tag: backup
+
+- model: tags.Tag
+  fields:
+    tag: koskom
+
+- model: tags.Tag
+  fields:
+    tag: ababrygg
+
+- model: tags.Tag
+  fields:
+    tag: c#
+
+- model: tags.Tag
+  fields:
+    tag: isbading
+
+- model: tags.Tag
+  fields:
+    tag: turgruppa
+
+- model: tags.Tag
+  fields:
+    tag: abagolf
+
+- model: tags.Tag
+  fields:
+    tag: seniornett
+
+- model: tags.Tag
+  fields:
+    tag: abarun
+
+- model: tags.Tag
+  fields:
+    tag: stipend-sushi
+
+- model: tags.Tag
+  fields:
+    tag: abakos
+
+- model: tags.Tag
+  fields:
+    tag: strikk&drikk
+
+- model: tags.Tag
+  fields:
+    tag: abaline
+
+- model: tags.Tag
+  fields:
+    tag: alkiser
+
+- model: tags.Tag
+  fields:
+    tag: abakuspokerklubb
+
+- model: tags.Tag
+  fields:
+    tag: abamat
+
+- model: tags.Tag
+  fields:
+    tag: gamedev
+
+- model: tags.Tag
+  fields:
+    tag: abaspin
+
+- model: tags.Tag
+  fields:
+    tag: foppal
+
+- model: tags.Tag
+  fields:
+    tag: ppp
+
+- model: tags.Tag
+  fields:
+    tag: abago
+
+- model: tags.Tag
+  fields:
+    tag: abasmash
+
+- model: tags.Tag
+  fields:
+    tag: sikkerhetsgruppa
+
+- model: tags.Tag
+  fields:
+    tag: bedpres
+
+- model: tags.Tag
+  fields:
+    tag: ntnu
+
+- model: tags.Tag
+  fields:
+    tag: gløs
+
+- model: tags.Tag
+  fields:
+    tag: trondheim
+
+- model: tags.Tag
+  fields:
+    tag: øl
+
+- model: tags.Tag
+  fields:
+    tag: brus
+
+- model: tags.Tag
+  fields:
+    tag: damer
+
+- model: tags.Tag
+  fields:
+    tag: web
+
+- model: tags.Tag
+  fields:
+    tag: microsoft
+
+- model: tags.Tag
+  fields:
+    tag: azure

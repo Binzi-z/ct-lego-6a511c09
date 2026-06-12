@@ -1,0 +1,19 @@
+{% extends "email/base.txt" %}
+
+{% block content %}
+
+Bedrift: {{ company_name }}
+Kontaktperson: {{ contact_person }}
+E-post: {{ mail }}
+Semestere: {{ semesters }}
+Arrangementer: {{ events }}
+Andre ønsker: {{ others }}
+Samarbeid: {{ collaborations }}
+Klassetrinn: {{ target_grades }}
+Deltakere: {{ participants }}
+Kommentar: {{ comment }}
+
+
+Interessemeldingene finnes også på {{ frontend_url }}/companyInterest/
+
+{% endblock %}

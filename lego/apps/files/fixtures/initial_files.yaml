@@ -1,0 +1,133 @@
+- pk: abakus.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: not_public.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: false
+- pk: abakus_arrkom.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_backup.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_bankkom.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_bedkom.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_fagkom.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+
+- pk: abakus_hs.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_koskom.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_labamba.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_logo.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_pr.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_readme.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: abakus_webkom.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: default_female_avatar.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+- pk: default_male_avatar.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: default_other_avatar.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: test_article_cover.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true
+- pk: test_event_cover.png
+  model: files.File
+  fields:
+    state: ready
+    file_type: image
+    token: token
+    public: true

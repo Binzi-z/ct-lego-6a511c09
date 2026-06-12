@@ -1,0 +1,9 @@
+{% extends "email/base.txt" %}
+
+{% block content %}
+
+Hei, {{ first_name }}!
+
+Begrenset e-post er nå sendt ut til alle mottakere.
+
+{% endblock %}

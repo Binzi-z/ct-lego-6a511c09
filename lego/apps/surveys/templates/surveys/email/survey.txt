@@ -1,0 +1,13 @@
+{% extends "email/base.txt" %}
+
+{% block content %}
+
+Hei, {{ first_name }}!
+
+Du har en ny undersøkelse å svare på for arrangementet {{ event }}. 
+
+Du vil ikke ha mulighet til å melde deg på et nytt arrangement på abakus.no før dette er gjort.
+
+Du kan svare på undersøkelsen ved å gå til {{ frontend_url }}/surveys/{{ survey }}/answer
+
+{% endblock %}

@@ -1,0 +1,38 @@
+- model: flatpages.page
+  pk: 1
+  fields:
+    title: Om oss
+    slug: om-oss
+    content: Abakus Linjeforening
+    require_auth: False
+
+- model: flatpages.page
+  pk: 2
+  fields:
+    title: Komiteer
+    slug: komiteer
+    content: Komiteer
+    require_auth: False
+
+- model: flatpages.page
+  pk: 3
+  fields:
+    title: Webkom
+    slug: webkom
+    content: Webkom
+    require_auth: False
+
+- model: flatpages.page
+  pk: 4
+  fields:
+    title: Bedkom
+    slug: bedkom
+    content: Bedkom
+    require_auth: False
+
+- model: flatpages.page
+  pk: 5
+  fields:
+    title: Arrkom
+    slug: Arrkom
+    content: HEIYO

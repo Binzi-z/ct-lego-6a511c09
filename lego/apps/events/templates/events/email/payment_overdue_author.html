@@ -1,0 +1,54 @@
+{% extends "email/base.html" %}
+
+{% block alert %}
+
+    <tr>
+        <td class="alert alert-bad">
+            Følgende har ikke betalt for arrangementet {{ event.title }}
+        </td>
+    </tr>
+
+{% endblock %}
+
+{% block content %}
+
+    <tr>
+        <td class="content-block">
+            Hei, {{ first_name }}!
+        </td>
+    </tr>
+
+    <tr>
+        <td class="content-block">
+            Her er en liste over de som ikke har betalt for {{ event }}:
+            <ul>
+            {% for user in users %}
+                <li>
+                {{ user.name }} med epost: <a href="mailto:{{ user.email }}">{{ user.email }}</a>
+                </li>
+            {% endfor %}
+            </ul>
+            Vennligst følg dette opp, og marker disse med betalt manuelt om dette er i orden
+
+        </td>
+    </tr>
+
+    <tr>
+        <td class="button">
+          <div>
+            <!--[if mso]>
+            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{ frontend_url }}/events/{{ id }}/administrate" style="height:45px;v-text-anchor:middle;width:155px;" arcsize="15%" strokecolor="#ffffff" fillcolor="#c0392b">
+                <w:anchorlock/>
+                <center style="color:#ffffff;font-family:Helvetica, Arial, sans-serif;font-size:14px;font-weight:regular;">Administrer arrangement</center>
+            </v:roundrect>
+            <![endif]-->
+            <a class="btn-primary" href="{{ frontend_url }}/events/{{ id }}/administrate"
+                style="background-color:#c0392b;border-radius:5px;color:#ffffff;display:inline-block;font-family:'Cabin', Helvetica, Arial, sans-serif;font-size:14px;font-weight:regular;line-height:45px;text-align:center;text-decoration:none;width:155px;-webkit-text-size-adjust:none;mso-hide:all;">
+                Administrer arrangement
+            </a>
+          </div>
+        </td>
+    </tr>
+
+
+{% endblock %}
